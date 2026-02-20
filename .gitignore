@@ -1,0 +1,58 @@
+# --- AoE2 Specific Asset Files ---
+# Graphics & Sprites
+*.sld
+*.png
+*.dds
+*.bmp
+*.jpg
+*.tga
+
+# Data & Logic
+*.dat
+*.gbg
+*.inc
+
+# Audio Files
+*.wav
+*.mp3
+*.wem
+*.bnk
+*.ogg
+
+# Map & Scenario Files
+*.rms
+*.scx
+*.aoe2scenario
+*.aoe2spgame
+
+# --- Modding Tool Artifacts ---
+# Advanced Genie Editor (AGE) backups
+*.dat.bak
+*.dat.old
+* - Backup.dat
+
+# SLD/SMX Tool backups
+*.sld.bak
+*.smx.bak
+
+# --- System & IDE Clutter ---
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Visual Studio / VS Code
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln
+*.vcxproj
+*.filters
+
+# --- General Junk ---
+*.log
+*.tmp
+*.bak
+*.zip
+*.7z
+*.rar
